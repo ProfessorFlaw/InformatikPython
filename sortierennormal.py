@@ -17,4 +17,5 @@ while i <= 6:
         j -=1
     liste[j] = hilf
     i += 1
+    print(liste)
 print(liste)

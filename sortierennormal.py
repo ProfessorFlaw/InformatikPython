@@ -1,7 +1,6 @@
 import random
 
 liste = []
-sortierteListe = []
 hilf = 0
 j = 0
 i = 0

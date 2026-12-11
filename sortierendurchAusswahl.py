@@ -16,5 +16,8 @@ for i in range(0, n):
     for k in range(i + 1, n):
        if liste[k] < liste[indexmin]:
            indexmin = k
-    liste[i], liste[indexmin] = liste[indexmin], liste[i]
+    #liste[i], liste[indexmin] = liste[indexmin], liste[i]
+    min = liste[i]
+    liste[i] = liste[indexmin]
+    liste[indexmin] = min
 print(liste)
